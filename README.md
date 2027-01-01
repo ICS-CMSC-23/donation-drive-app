@@ -1,16 +1,17 @@
-# Donation Drive Application
+# Donation Drive
 
-A new Flutter project.
+Donors and organizations manage donations and drives in a Flutter app backed by Firebase.
 
-## Getting Started
+## Getting started
 
-This project is a starting point for a Flutter application.
+Install Flutter and connect a device or start an emulator. Configure a development Firebase project for the target platform and check the app’s Firebase settings before using sample accounts. Run these commands beside `pubspec.yaml`.
 
-A few resources to get you started if this is your first Flutter project:
+```sh
+flutter pub get
+flutter analyze
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Walkthrough
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Trace a donation from `lib/models/donation_model.dart` through `lib/providers/donation_provider.dart` to `lib/api/firebase_donation_api.dart`. Check the admin screens under `lib/screens/admin/` with test records.
